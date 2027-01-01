@@ -1,0 +1,12 @@
+{
+  "vin": "WAUZZZ...",
+  "country": "NL",
+  "language": "nl",
+  "interval_min": 15,
+  "domoticz_url": "http://127.0.0.1:8080",
+  "domoticz_user": "",
+  "domoticz_pass": "",
+  "idx_soc": 0,
+  "idx_range": 0,
+  "idx_status": 0
+}
