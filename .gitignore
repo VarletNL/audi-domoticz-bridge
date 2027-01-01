@@ -6,3 +6,6 @@ state.json
 # python
 __pycache__/
 *.pyc
+
+# local notes (not for the public repo)
+FORUM-POST.md
